@@ -1,0 +1,19 @@
+{
+  "response": [
+    {
+      "datetime": 1796462459,
+      "filename": "CloverProject-4.2-20261205_092125-OFFICIAL-cas-GMS.zip",
+      "id": "7f25ffabe32a26535cfd74167cdfa0c24100f373877f8007b27d2e11d8f78b4a",
+      "md5": "83c2baa21d3a8e0bd1bb5e4abb6f6191",
+      "size": 3393023637,
+      "url": "https://ota.thecloverproject.com/cas/4.2/CloverProject-4.2-20261205_092125-OFFICIAL-cas-GMS.zip",
+      "version": "4.2",
+      "romtype": "official",
+      "devicename": "Xiaomi Mi 10 Ultra",
+      "maintainer": "Waddah",
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "metadata:69:344,metadata.pb:481:226"
+    }
+  ]
+}
