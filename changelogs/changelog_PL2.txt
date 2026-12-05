@@ -1,0 +1,13 @@
+Highlights & Device Specific Changes:
+Build type: Stable
+Device: Nokia 6.1 (PL2)
+Device maintainer: Abhi
+
+
+===== 05 December 2026 =====
+
+* Initial official Clover Project 4.2 (Android 17) release for Nokia 6.1 (PL2)
+* Kernel 4.19.325 with Multi-Gen LRU and binder/binderfs updates backported
+* Tuned SDM630 inverted-cluster cpusets, memlat, PowerHAL profiles, and thermal mitigation rules
+* Added TAS2557 SmartAmp DSP firmware, enabled Dolby Atmos, and switched to AOSP audio_policy_volumes
+* Fixed sec-nfc I2C/clock/DT/suspend behavior and added PM660 haptics, extcon, and PowerHAL SELinux rules

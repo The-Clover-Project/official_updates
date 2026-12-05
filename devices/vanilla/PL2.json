@@ -1,0 +1,20 @@
+{
+  "response": [
+    {
+      "datetime": 1796484404,
+      "filename": "CloverProject-4.2-20261205-OFFICIAL-PL2-VANILLA.zip",
+      "id": "98106e84276ec353d580ca49b8b701bc9ce305859b490cb8129124927c40a83f",
+      "md5": "5396cff2e2aaab58cc1cb44271892f38",
+      "size": 1054773023,
+      "url": "https://ota.thecloverproject.com/pl2/4.2/CloverProject-4.2-20261205-OFFICIAL-PL2-VANILLA.zip",
+      "version": "4.2",
+      "romtype": "official",
+      "devicename": "Nokia 6.1",
+      "maintainer": "ABHI",
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:3492:110605,payload.bin:3492:1054766160,payload_properties.txt:1054769710:156,apex_info.pb:2031:1414,metadata:69:661,metadata.pb:798:1185",
+      "ota_id": "d9477d855b839270"
+    }
+  ]
+}
