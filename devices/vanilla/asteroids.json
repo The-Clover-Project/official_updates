@@ -1,20 +1,29 @@
 {
   "response": [
     {
-      "datetime": 1794556749,
-      "filename": "CloverProject-4.1-20261113-OFFICIAL-asteroids-VANILLA.zip",
-      "id": "2af8e2523fcab34c9ae8d7b5fe72a8fc9464cdcf6e8eadc2320d3fcafc1f8773",
-      "md5": "619a10a2f569eed4a08af9ba51d5fc58",
-      "size": 2029993146,
-      "url": "https://ota.thecloverproject.com/asteroids/4.1/CloverProject-4.1-20261113-OFFICIAL-asteroids-VANILLA.zip",
-      "version": "4.1",
+      "datetime": 1796465483,
+      "filename": "CloverProject-4.2-20261205-OFFICIAL-asteroids-VANILLA.zip",
+      "id": "7cfb1a8b66b61d5e0a133c2b029c623fe178cf56af92f9169227aed7fb29ae01",
+      "md5": "ed987eb92dfb4b19d136f1785e44fa9d",
+      "size": 2031750111,
+      "url": "https://ota.thecloverproject.com/asteroids/4.2/CloverProject-4.2-20261205-OFFICIAL-asteroids-VANILLA.zip",
+      "version": "4.2",
       "romtype": "official",
       "devicename": "Nothing Phone 3a/Pro",
       "maintainer": "NayanYC",
       "os_sdk_level": 37,
-      "os_patch_level": "2026-11-05",
-      "ota_property_files": "payload_metadata.bin:4779:92141,payload.bin:4779:2029984934,payload_properties.txt:2029989771:155,apex_info.pb:2282:1481,care_map.pb:3810:922,metadata:69:704,metadata.pb:841:1393",
-      "ota_id": "2efb9895b23c2ec8"
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:4779:92148,payload.bin:4779:2031741899,payload_properties.txt:2031746736:155,apex_info.pb:2282:1481,care_map.pb:3810:922,metadata:69:704,metadata.pb:841:1393",
+      "ota_id": "981ec4ec5d239b30",
+      "incrementals": [
+        {
+          "from": "2efb9895b23c2ec8",
+          "to": "981ec4ec5d239b30",
+          "url": "https://ota.thecloverproject.com/asteroids/incremental/CloverProject-4.2-OFFICIAL-asteroids-VANILLA-2efb9895-to-981ec4ec.zip",
+          "size": 286234574,
+          "sha256": "623e04ee5c615934e0ef8ec1e186e958ab2641028a4db7b681f5a35d819d5fc0"
+        }
+      ]
     }
   ]
 }
