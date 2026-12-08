@@ -86,8 +86,8 @@
     "image": "images/devices/onyx.png",
     "heroImage": "images/devices/download/onyx.png",
     "released": true,
-    "version": "4.1",
-    "datetime": 1794683159,
+    "version": "4.2",
+    "datetime": 1796627942,
     "variants": [
       "gms",
       "vanilla"
