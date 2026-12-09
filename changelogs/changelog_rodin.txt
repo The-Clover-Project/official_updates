@@ -3,6 +3,23 @@ Build type: Stable
 Device: POCO X7 Pro / Redmi Turbo 4
 Device maintainer: RAM-UNLOK
 
+===== 8 December 2026 =====
+
+* Updated blobs and configs to OS4.0.2.0.XOJMIXM (rodin_global)
+* Updated MIUI Camera to v6.7.000570.4 (dropped Leica features)
+* Added Livephoto support for MIUI Camera
+* Updated Fenrir LK patch to OS4.0.2.0.XOJMIXM
+* Shipped Yuki kernel 6.6.144-android15-8-g705f673c134b-Yuki-ユキ-4k (December 2026 ASB)
+* Updated kernel modules to OS4.0.2.0.XOJMIXM
+* Restored ColorDisplayManager under Settings > Display
+* Updated shims for Codec2
+* Restored ARM gralloc shared access usage flags to OS3.0.304.0.WOJMIXM
+* Moved Xiaomi Settings tile to Homepage "System Info Category"
+* Fixed f2fs error in recovery and GApps flash issue on vanilla builds
+* Cleaned up init rc files
+* Enabled offline charging and fixed charger mode permissions
+* Patched libnfc-nxp.conf to adhere to AIDL 2.0 HAL requirements
+
 ===== 22 November 2026 =====
 
 * Update blobs to OS3.0.304.0.WOJMIXM
