@@ -105,8 +105,8 @@
     "image": "images/devices/rodin.png",
     "heroImage": "images/devices/download/rodin.png",
     "released": true,
-    "version": "4.1",
-    "datetime": 1795302897,
+    "version": "4.2",
+    "datetime": 1796760006,
     "variants": [
       "gms",
       "vanilla"
