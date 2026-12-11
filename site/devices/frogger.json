@@ -1,0 +1,50 @@
+{
+  "name": "Nothing Phone 4a",
+  "brand": "Nothing",
+  "tagline": "Experience the perfect blend of performance and customization with our Pixel-inspired custom ROM for your device.",
+  "maintainer": {
+    "name": "JassiV",
+    "githubUrl": "https://github.com/JassiV03"
+  },
+  "installationGuide": {
+    "steps": [
+      {
+        "title": "Prerequisites",
+        "description": "• Ensure your device's <b>bootloader is unlocked</b>.<br>• <b>Backup your data!</b> A clean flash will wipe all data.<br>• Use official latest <b>Google Platform-Tools</b> (avoid outdated Minimal ADB/Fastboot).<br>• <i>Note: Separate images like boot.img, dtbo.img, vendor_boot.img, and init_boot.img are <b>NOT required</b>.</i>"
+      },
+      {
+        "title": "Reboot to Bootloader",
+        "description": "Connect your phone via USB and reboot to Bootloader by typing:<pre><code>adb reboot bootloader</code></pre>Alternatively, power off the phone and hold <b>Volume Down + Power</b>."
+      },
+      {
+        "title": "Reboot to FastbootD",
+        "description": "From bootloader mode, reboot to FastbootD by typing:<pre><code>fastboot reboot fastboot</code></pre>"
+      },
+      {
+        "title": "Flash Recovery (Only Required if Coming from Stock NothingOS)",
+        "description": "If coming from Stock Nothing OS, flash the recovery image:<pre><code>fastboot flash recovery recovery.img</code></pre>Then reboot into the new recovery's FastbootD mode:<pre><code>fastboot reboot bootloader\nfastboot reboot fastboot</code></pre><i>(Skip this step if coming from another custom ROM or dirty updating).</i>"
+      },
+      {
+        "title": "Wipe Super Partition (Only Required if Coming from Stock or Another ROM that is not using 6.1 kernel)",
+        "description": "While in FastbootD mode, wipe the super partition by typing:<pre><code>fastboot wipe-super super_empty.img</code></pre><i>(Required for clean flash when coming from Stock or another ROM; skip if dirty updating).</i>"
+      },
+      {
+        "title": "Reboot to Recovery",
+        "description": "Reboot into Recovery mode by typing:<pre><code>fastboot reboot recovery</code></pre>"
+      },
+      {
+        "title": "Sideload Clover ROM",
+        "description": "In recovery, navigate to <b>Apply Update → Apply from ADB</b>, then sideload the ROM by typing:<pre><code>adb sideload CloverProject*.zip</code></pre>• <i>Note: Sideload progress frequently pauses at 47% or 94% — this is completely normal.</i><br>• If prompted to install additional packages, choose <b>No</b>."
+      },
+      {
+        "title": "Factory Reset / Format Data",
+        "description": "From the main recovery menu, select <b>Factory Reset → Format data/factory reset</b> and confirm.<br><i>(Skip this step if you are dirty updating / upgrading from an earlier build of this ROM).</i>"
+      },
+      {
+        "title": "Reboot to System",
+        "description": "Select <b>Reboot system now</b>. The first boot may take a few minutes. Enjoy Clover!"
+      }
+    ],
+    "warning": "Incorrect installation may brick your device. We are not responsible for any damage to your device. Proceed at your own risk."
+  }
+}
