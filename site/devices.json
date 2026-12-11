@@ -196,6 +196,22 @@
     "changelog": "changelog_Spacewar.txt"
   },
   {
+    "codename": "frogger",
+    "name": "Nothing Phone 4a",
+    "brand": "Nothing",
+    "maintainer": {
+      "name": "JassiV",
+      "githubUrl": "https://github.com/JassiV03"
+    },
+    "image": "images/devices/frogger.png",
+    "heroImage": "images/devices/download/frogger.png",
+    "released": false,
+    "version": null,
+    "datetime": null,
+    "variants": [],
+    "changelog": null
+  },
+  {
     "codename": "beryllium",
     "name": "POCO F1",
     "brand": "Poco",
