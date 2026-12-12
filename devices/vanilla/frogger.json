@@ -1,0 +1,18 @@
+{
+  "response": [
+    {
+      "datetime": 1796889333,
+      "filename": "CloverProject-4.2-20261210-OFFICIAL-frogger-VANILLA.zip",
+      "id": "9bca9cef578a4da660ebbfa3a8a116bc89e788f2a1c277f3dff9915136075501",
+      "md5": "c20e0c065428142bd1410301c781970a",
+      "size": 1754433687,
+      "url": "https://get.thecloverproject.com/folder/frogger/4.x/4.2/CloverProject-4.2-20261210-OFFICIAL-frogger-VANILLA.zip",
+      "version": "4.2",
+      "romtype": "official",
+      "devicename": "Nothing 4A",
+      "maintainer": "JassiV",
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-12-05"
+    }
+  ]
+}

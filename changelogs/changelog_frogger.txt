@@ -1,0 +1,8 @@
+Highlights & Device Specific Changes:
+Build type: Official
+Device: Nothing Phone (4a) (frogger)
+Device maintainer: JassiV
+
+===== 9 December 2026 =====
+
+* Initial build for frogger
