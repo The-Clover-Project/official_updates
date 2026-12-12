@@ -125,9 +125,10 @@
     "heroImage": "images/devices/download/cas.png",
     "released": true,
     "version": "4.2",
-    "datetime": 1796462459,
+    "datetime": 1796576747,
     "variants": [
-      "gms"
+      "gms",
+      "vanilla"
     ],
     "changelog": "changelog_cas.txt"
   },
