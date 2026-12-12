@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1796462459,
-      "filename": "CloverProject-4.2-20261205_092125-OFFICIAL-cas-GMS.zip",
-      "id": "7f25ffabe32a26535cfd74167cdfa0c24100f373877f8007b27d2e11d8f78b4a",
-      "md5": "83c2baa21d3a8e0bd1bb5e4abb6f6191",
-      "size": 3393023637,
-      "url": "https://ota.thecloverproject.com/cas/4.2/CloverProject-4.2-20261205_092125-OFFICIAL-cas-GMS.zip",
+      "datetime": 1796576747,
+      "filename": "CloverProject-4.2-20261206_171012-OFFICIAL-cas-GMS.zip",
+      "id": "3628a17b17299845ada93d780ab8310e4eb88e83e2243848000e00c6542d0d84",
+      "md5": "138fbc658ad6cd48d133481cb4725979",
+      "size": 3393043371,
+      "url": "https://ota.thecloverproject.com/cas/4.2/CloverProject-4.2-20261206_171012-OFFICIAL-cas-GMS.zip",
       "version": "4.2",
       "romtype": "official",
       "devicename": "Xiaomi Mi 10 Ultra",
