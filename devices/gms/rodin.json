@@ -1,20 +1,29 @@
 {
   "response": [
     {
-      "datetime": 1796760006,
-      "filename": "CloverProject-4.2-20261208-OFFICIAL-rodin-GMS.zip",
-      "id": "7c9260ba114718ec71d990d94b5ca1885a20c91652c083e49bfce19ce8f4fb8e",
-      "md5": "da568af5d5557c82216dac08f625253f",
-      "size": 3531302697,
-      "url": "https://ota.thecloverproject.com/rodin/4.2/CloverProject-4.2-20261208-OFFICIAL-rodin-GMS.zip",
-      "version": "4.2",
+      "datetime": 1797955456,
+      "filename": "CloverProject-4.3-20261222-OFFICIAL-rodin-GMS.zip",
+      "id": "073b9d5804825dad0b75f350d85e71365be12d5036e06ecf791d1333614192a7",
+      "md5": "35041425737224b280d0a2903e32c948",
+      "size": 3535150849,
+      "url": "https://ota.thecloverproject.com/rodin/4.3/CloverProject-4.3-20261222-OFFICIAL-rodin-GMS.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "POCO X7 Pro / Redmi Turbo 4",
       "maintainer": "RAM-UNLOK",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:5132:131574,payload.bin:5132:3531294131,payload_properties.txt:3531299321:156,apex_info.pb:2383:1581,care_map.pb:4011:1074,metadata:69:707,metadata.pb:844:1491",
-      "ota_id": "11ef5b5ff8c1da7e"
+      "ota_property_files": "payload_metadata.bin:5034:132038,payload.bin:5034:3535142381,payload_properties.txt:3535147473:156,apex_info.pb:2329:1581,care_map.pb:3957:1030,metadata:69:701,metadata.pb:838:1443",
+      "ota_id": "f8360951a9d8957f",
+      "incrementals": [
+        {
+          "from": "11ef5b5ff8c1da7e",
+          "to": "f8360951a9d8957f",
+          "url": "https://ota.thecloverproject.com/rodin/incremental/CloverProject-4.3-OFFICIAL-rodin-GMS-11ef5b5f-to-f8360951.zip",
+          "size": 133319348,
+          "sha256": "0c5fe6afb23dbaa1a1ef8a980cdc12c2cabb932e2b720eb987a95e923bf67a66"
+        }
+      ]
     }
   ]
 }

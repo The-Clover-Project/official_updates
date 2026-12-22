@@ -3,6 +3,15 @@ Build type: Stable
 Device: POCO X7 Pro / Redmi Turbo 4
 Device maintainer: RAM-UNLOK
 
+===== 22 December 2026 =====
+
+* Ship Clover Launcher
+* Update Xiaomi Parts from Nightly
+* Fix app-to-profile thermal mapping
+* Add Support For 90w fast charging
+* Enable Touch and OTG support on recovery
+* Retune powerhint for battery and balanced gaming
+
 ===== 8 December 2026 =====
 
 * Updated blobs and configs to OS4.0.2.0.XOJMIXM (rodin_global)
