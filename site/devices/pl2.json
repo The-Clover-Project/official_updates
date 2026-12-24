@@ -26,7 +26,7 @@
       },
       {
         "title": "Reboot To Recovery",
-        "description": "Boot into recovery:<pre><code>fastboot reboot recovery</code></pre><i>(Or hold <b>Volume Up + Power</b> while plugged into USB until the Android One logo appears, then release Power while keeping Volume Up held.)</i>"
+        "description": "Hold <b>Volume Up + Power</b> while plugged into USB until the Android One logo appears, then release Power while keeping Volume Up held."
       },
       {
         "title": "Wipe Data",
