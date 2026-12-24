@@ -4,6 +4,14 @@ Device: Nokia 6.1 (PL2)
 Device maintainer: Abhi
 
 
+===== 23 December 2026 =====
+
+* Synced with latest LineageOS changes
+* Fixed ADSP audio daemon startup
+* Tuned VSync for smoother display
+* Improved responsiveness (GPU floor & touch boost)
+* Addressed SELinux denials and minor fixes
+
 ===== 05 December 2026 =====
 
 * Initial official Clover Project 4.2 (Android 17) release for Nokia 6.1 (PL2)

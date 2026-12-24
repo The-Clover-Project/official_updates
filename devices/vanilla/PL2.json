@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1796484404,
-      "filename": "CloverProject-4.2-20261205-OFFICIAL-PL2-VANILLA.zip",
-      "id": "98106e84276ec353d580ca49b8b701bc9ce305859b490cb8129124927c40a83f",
-      "md5": "5396cff2e2aaab58cc1cb44271892f38",
-      "size": 1054773023,
-      "url": "https://ota.thecloverproject.com/pl2/4.2/CloverProject-4.2-20261205-OFFICIAL-PL2-VANILLA.zip",
-      "version": "4.2",
+      "datetime": 1798006405,
+      "filename": "CloverProject-4.3-20261223-OFFICIAL-PL2-VANILLA.zip",
+      "id": "5618adac9a419403d79cfd7998f00c97a445652a7a763d20ad7ff24adecb8037",
+      "md5": "6a5fe0aa9d2205d55949a37435655fb5",
+      "size": 1036963480,
+      "url": "https://ota.thecloverproject.com/pl2/4.3/CloverProject-4.3-20261223-OFFICIAL-PL2-VANILLA.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "Nokia 6.1",
       "maintainer": "ABHI",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:3492:110605,payload.bin:3492:1054766160,payload_properties.txt:1054769710:156,apex_info.pb:2031:1414,metadata:69:661,metadata.pb:798:1185",
-      "ota_id": "d9477d855b839270"
+      "ota_property_files": "payload_metadata.bin:3452:109129,payload.bin:3452:1036956657,payload_properties.txt:1036960167:156,apex_info.pb:1991:1414,metadata:69:656,metadata.pb:793:1150",
+      "ota_id": "607749e6e7738ebc"
     }
   ]
 }
