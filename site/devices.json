@@ -29,8 +29,8 @@
     "image": "images/devices/pl2.png",
     "heroImage": "images/devices/download/pl2.png",
     "released": true,
-    "version": "4.2",
-    "datetime": 1796488961,
+    "version": "4.3",
+    "datetime": 1798005511,
     "variants": [
       "gms",
       "vanilla"
