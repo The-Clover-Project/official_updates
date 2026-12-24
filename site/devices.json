@@ -10,8 +10,8 @@
     "image": "images/devices/alioth.png",
     "heroImage": "images/devices/download/alioth.png",
     "released": true,
-    "version": "4.2",
-    "datetime": 1796467410,
+    "version": "4.3",
+    "datetime": 1798036456,
     "variants": [
       "gms",
       "vanilla"
