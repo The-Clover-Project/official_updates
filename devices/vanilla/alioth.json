@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1796469689,
-      "filename": "CloverProject-4.2-20261205-OFFICIAL-alioth-VANILLA.zip",
-      "id": "97e54ce6101481ea7a06ca0ec9ff8e673176e1c1e4a4593cb05eeafcdec52e65",
-      "md5": "3c794c5a2a932f8756f055d34fcd3d35",
-      "size": 1794415997,
-      "url": "https://ota.thecloverproject.com/alioth/4.2/CloverProject-4.2-20261205-OFFICIAL-alioth-VANILLA.zip",
-      "version": "4.2",
+      "datetime": 1798040701,
+      "filename": "CloverProject-4.3-20261223-OFFICIAL-alioth-VANILLA.zip",
+      "id": "7be7f0155e752c9e3f0a01fff12ca039a87558c10a0186fdab82cd627a0f0b4b",
+      "md5": "37b0b5c103b5c65c9d78f1b9d0028d25",
+      "size": 1783184517,
+      "url": "https://ota.thecloverproject.com/alioth/4.3/CloverProject-4.3-20261223-OFFICIAL-alioth-VANILLA.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "Mi 11x / Poco F3",
       "maintainer": "Perses",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:4498:169383,payload.bin:4498:1794408065,payload_properties.txt:1794412621:156,apex_info.pb:2012:1414,care_map.pb:3473:978,metadata:69:705,metadata.pb:842:1122",
-      "ota_id": "138f5cefd983de04"
+      "ota_property_files": "payload_metadata.bin:4498:168364,payload.bin:4498:1783176585,payload_properties.txt:1783181141:156,apex_info.pb:2012:1414,care_map.pb:3473:978,metadata:69:705,metadata.pb:842:1122",
+      "ota_id": "3298ac5b432e57e8"
     }
   ]
 }

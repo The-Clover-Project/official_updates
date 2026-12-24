@@ -3,6 +3,33 @@ Build type: Stable
 Device: Poco F3/ Mi 11x
 Device maintainer: Perses
 
+===== 23 December 2026 =====
+
+* Added a skin-temperature thermal HAL and updated thermal thresholds.
+* XiaomiParts: Select thermal profiles automatically for games, camera and calls, with a switch to disable it.
+* Allow sustained gaming to keep full speed until the device reaches 46°C.
+* Normalized battery current polarity with a device-specific Health service.
+* Updated modem power accounting in the Android 17 power profile.
+* Boosted HDR only when HDR content fills at least half of the screen.
+* Fixed CarrierConfig entries and Wi-Fi calling modes; improved IWLAN handover and soft AP channel behavior.
+* Followed the upstream wfdservice rename and fixed stock init entries.
+* Forwarded camera performance boosts to PowerHAL; tuned interaction, game-loading, battery-saver and camera power hints.
+* Improved media: low-latency OMX decoders, AVC/VP8 CBR, and hardware codecs preferred for thumbnails.
+* Updated media volume curves to stock HyperOS values.
+* Fixed MIUS proximity idle poll timeout retries and updated the Android 17 power profile.
+* Fixed hwcomposer startup service name and FOD sysfs path; guarded missing sysfs writes.
+* Updated XiaomiParts to Material 3 Expressive styling across the UI.
+* Matched the SystemUI camera protection ring to stock.
+* Dropped legacy radio power-saving properties and tuned Wi-Fi defaults.
+* Made /metadata writes durable and adjusted wrappedkey mount options.
+* Populated the modem configuration cache safely and limited mlock to 64 KB.
+* Selected ART and product defaults per RAM/variant and avoided clearing an unset hardware SKU.
+* Preserved platform refresh-rate defaults across overrides and dropped per-app profiles when packages are removed.
+* Retried restoring touch sampling during boot.
+* Cleaned up duplicate properties, sepolicy rules, unused overlays and extraction lists; disabled debug logging in Pocket Mode and XiaomiParts.
+* Fixed alioth health service package selection for the Soong build.
+
+
 ===== 05 December 2026 =====
 
 * parts: Rework HBM
