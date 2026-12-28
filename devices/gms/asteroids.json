@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1796464244,
-      "filename": "CloverProject-4.2-20261205-OFFICIAL-asteroids-GMS.zip",
-      "id": "13c8f0618c22907b5622e302355b34006921e99b7ea4865daaeecf0bef374b66",
-      "md5": "87c6bed2e681f7db38eff363cee5e1df",
-      "size": 3117447926,
-      "url": "https://ota.thecloverproject.com/asteroids/4.2/CloverProject-4.2-20261205-OFFICIAL-asteroids-GMS.zip",
-      "version": "4.2",
+      "datetime": 1798446604,
+      "filename": "CloverProject-4.3-20261228-OFFICIAL-asteroids-GMS.zip",
+      "id": "7acac3536f1c148586226e849e2af97e0b1bc13fdbb8a7bdad0e285939073298",
+      "md5": "e3a0a8b838461e64c7d51eb42c824aa4",
+      "size": 3130919828,
+      "url": "https://ota.thecloverproject.com/asteroids/4.3/CloverProject-4.3-20261228-OFFICIAL-asteroids-GMS.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "Nothing Phone 3a/Pro",
       "maintainer": "NayanYC",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:4817:130360,payload.bin:4817:3117439675,payload_properties.txt:3117444550:156,apex_info.pb:2284:1515,care_map.pb:3846:924,metadata:69:705,metadata.pb:842:1394",
-      "ota_id": "d6b6a5efd11c42b7",
+      "ota_property_files": "payload_metadata.bin:4818:130867,payload.bin:4818:3130911576,payload_properties.txt:3130916452:156,apex_info.pb:2284:1515,care_map.pb:3846:925,metadata:69:705,metadata.pb:842:1394",
+      "ota_id": "abaa11caa7755b50",
       "incrementals": [
         {
           "from": "da447f378f6dba59",
@@ -22,6 +22,13 @@
           "url": "https://ota.thecloverproject.com/asteroids/incremental/CloverProject-4.2-OFFICIAL-asteroids-GMS-da447f37-to-d6b6a5ef.zip",
           "size": 221270469,
           "sha256": "4d12d65e607a4bd693bf7cfd9858482988ba626c4195509697f4eab7e535e769"
+        },
+        {
+          "from": "d6b6a5efd11c42b7",
+          "to": "abaa11caa7755b50",
+          "url": "https://ota.thecloverproject.com/asteroids/incremental/CloverProject-4.3-OFFICIAL-asteroids-GMS-d6b6a5ef-to-abaa11ca.zip",
+          "size": 242557033,
+          "sha256": "1bd2d9dc61fac2e9de60a6b7606913deb3b0cf86b05e5c465f2bca0a0350eab1"
         }
       ]
     }
