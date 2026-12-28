@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1796465483,
-      "filename": "CloverProject-4.2-20261205-OFFICIAL-asteroids-VANILLA.zip",
-      "id": "7cfb1a8b66b61d5e0a133c2b029c623fe178cf56af92f9169227aed7fb29ae01",
-      "md5": "ed987eb92dfb4b19d136f1785e44fa9d",
-      "size": 2031750111,
-      "url": "https://ota.thecloverproject.com/asteroids/4.2/CloverProject-4.2-20261205-OFFICIAL-asteroids-VANILLA.zip",
-      "version": "4.2",
+      "datetime": 1798454075,
+      "filename": "CloverProject-4.3-20261228-OFFICIAL-asteroids-VANILLA.zip",
+      "id": "dce910c05475ac6bebd3d86bf55829cdf3d3c60afaed41577e975c221e422836",
+      "md5": "1c060e0aedbd08ae40a12477ea4e2e2f",
+      "size": 2045432663,
+      "url": "https://ota.thecloverproject.com/asteroids/4.3/CloverProject-4.3-20261228-OFFICIAL-asteroids-VANILLA.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "Nothing Phone 3a/Pro",
       "maintainer": "NayanYC",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:4779:92148,payload.bin:4779:2031741899,payload_properties.txt:2031746736:155,apex_info.pb:2282:1481,care_map.pb:3810:922,metadata:69:704,metadata.pb:841:1393",
-      "ota_id": "981ec4ec5d239b30",
+      "ota_property_files": "payload_metadata.bin:4779:92657,payload.bin:4779:2045424451,payload_properties.txt:2045429288:155,apex_info.pb:2282:1481,care_map.pb:3810:922,metadata:69:704,metadata.pb:841:1393",
+      "ota_id": "af44565ed01d4cd4",
       "incrementals": [
         {
           "from": "2efb9895b23c2ec8",
@@ -22,6 +22,13 @@
           "url": "https://ota.thecloverproject.com/asteroids/incremental/CloverProject-4.2-OFFICIAL-asteroids-VANILLA-2efb9895-to-981ec4ec.zip",
           "size": 286234574,
           "sha256": "623e04ee5c615934e0ef8ec1e186e958ab2641028a4db7b681f5a35d819d5fc0"
+        },
+        {
+          "from": "981ec4ec5d239b30",
+          "to": "af44565ed01d4cd4",
+          "url": "https://ota.thecloverproject.com/asteroids/incremental/CloverProject-4.3-OFFICIAL-asteroids-VANILLA-981ec4ec-to-af44565e.zip",
+          "size": 307854123,
+          "sha256": "527ba01914efdc538a22e783be09397debf12d291fc51c32235e4d81678178a2"
         }
       ]
     }

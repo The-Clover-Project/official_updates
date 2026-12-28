@@ -3,6 +3,19 @@ Build type: Stable
 Device: Nothing Phone 3a/Pro
 Device maintainer: NayanYC
 
+=== 28/12/26 ===
+
+* Upstream Kernel to 6.1.195
+* Updated vendor/firmware to Asteroids_C5.0-261209-1815
+* Fixed EuiccGoogle boot crashes on non-eSIM variants
+* Fixed Dolby Codec2 service crashes on boot
+* Fixed ringtone / multi-sink audio routing when Bluetooth headphones are connected
+* Fixed tap-to-show ambient display waking the full screen
+* Fixed display ESD state lockout on ignored status failures
+* Updated Nothing Camera to 17.0.01.11.01 (C5.0)
+* Improved status bar padding and centered display cutout bounding rect
+* Improved overall smoothness and stabilty
+
 === 05/12/26 ===
 
 * Upstream Kernel to 6.1.193
