@@ -48,8 +48,8 @@
     "image": "images/devices/asteroids.png",
     "heroImage": "images/devices/download/asteroids.png",
     "released": true,
-    "version": "4.2",
-    "datetime": 1796464244,
+    "version": "4.3",
+    "datetime": 1798446604,
     "variants": [
       "gms",
       "vanilla"
