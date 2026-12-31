@@ -4,6 +4,15 @@ Device: Nokia 6.1 (PL2)
 Device maintainer: Abhi
 
 
+===== 25 December 2026 =====
+
+* Synced with latest LineageOS changes
+* Fixed ADSP audio daemon startup
+* Tuned VSync for smoother display
+* Improved responsiveness (GPU floor & touch boost)
+* Addressed SELinux denials and minor fixes
+* Fix network and wifi bugs
+
 ===== 23 December 2026 =====
 
 * Synced with latest LineageOS changes
